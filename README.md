@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/banner.jpeg" alt="Super Power Options: a power management and shutdown scheduler for Windows, macOS and Linux. Schedule sleep, hibernate, restart or shutdown by countdown or exact time, keep the machine awake until then, and follow the countdown from the system tray." width="100%">
+</p>
+
 # ⚡ Super Power Options
 
 [![Release](https://img.shields.io/github/v/release/ImmuneMoon/Super-Power-Options?color=blue&logo=github)](https://github.com/ImmuneMoon/Super-Power-Options/releases/latest)
